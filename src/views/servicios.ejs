@@ -1,0 +1,22 @@
+<%- include('templates/header.ejs') %>
+    <%- include('templates/nav.ejs') %>
+        <h1>
+            <%= titulo %>
+        </h1>
+
+        <section>
+            <% servicios.forEach(usuario=> { %>
+
+                <article>
+                    <h2>
+                        <%= usuario.name %>
+                    </h2>
+                    <p>
+                        <%= usuario. email %>
+                    </p>
+                </article>
+
+                <% }) %>
+        </section>
+
+        <%- include('templates/footer.ejs') %>
